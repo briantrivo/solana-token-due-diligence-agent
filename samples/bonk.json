@@ -1,0 +1,234 @@
+{
+  "query": "bonk",
+  "resolved": {
+    "coin_id": "bonk",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "name": "Bonk",
+    "symbol": "BONK",
+    "via": "coin id"
+  },
+  "generated_at_utc": "2026-12-11T14:16:31+00:00",
+  "market": {
+    "price_usd": 1.85e-06,
+    "market_cap_usd": 163200503.0,
+    "total_volume_usd": 12992453.0,
+    "market_cap_rank": 161,
+    "ath_change_pct": -96.81602,
+    "price_change_24h_pct": -1.96655,
+    "price_change_7d_pct": -7.9642,
+    "price_change_30d_pct": -34.86897,
+    "circulating_supply": 87994253900403.86,
+    "total_supply": 87994253900403.86,
+    "categories": [
+      "BNB Chain Ecosystem",
+      "Solana Ecosystem",
+      "Polygon Ecosystem",
+      "Meme",
+      "Arbitrum Ecosystem",
+      "Ethereum Ecosystem",
+      "Aptos Ecosystem",
+      "Dog-Themed",
+      "Solana Meme",
+      "Neon Ecosystem",
+      "GMCI Meme Index",
+      "GMCI Index",
+      "Made in USA",
+      "Unichain Ecosystem",
+      "Coinbase 50 Index",
+      "4chan-Themed"
+    ]
+  },
+  "onchain": {
+    "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+    "pools_found": 20,
+    "total_reserve_usd": 629728.81,
+    "dex_volume_24h_usd": 359005.24,
+    "top_pools": [
+      {
+        "pool": "Bonk / SOL",
+        "dex": "orca",
+        "reserve_usd": 179512.6163,
+        "volume_24h_usd": 159688.75728083,
+        "price_change_24h_pct": "-1.9"
+      },
+      {
+        "pool": "Bonk / USDC",
+        "dex": "meteora",
+        "reserve_usd": 187930.7688,
+        "volume_24h_usd": 131470.524413173,
+        "price_change_24h_pct": "-2.54"
+      },
+      {
+        "pool": "Bonk / USDC",
+        "dex": "zerofi",
+        "reserve_usd": 56787.3102,
+        "volume_24h_usd": 30828.3953562206,
+        "price_change_24h_pct": "-2.95"
+      },
+      {
+        "pool": "Bonk / SOL",
+        "dex": "meteora",
+        "reserve_usd": 29691.0262,
+        "volume_24h_usd": 6414.365118763,
+        "price_change_24h_pct": "-1.02"
+      },
+      {
+        "pool": "Bonk / SOL",
+        "dex": "orca",
+        "reserve_usd": 44527.3376,
+        "volume_24h_usd": 2937.5703783525,
+        "price_change_24h_pct": "-2.27"
+      }
+    ],
+    "token_price_usd": 1.847637563e-06,
+    "fdv_usd": 162581488.859393,
+    "total_supply_onchain": "8799425389540201365.0"
+  },
+  "chain": {
+    "mint": {
+      "found": true,
+      "program": "spl-token",
+      "mint_authority": null,
+      "freeze_authority": null,
+      "supply_raw": "8799425389540201365",
+      "decimals": 5,
+      "is_initialized": true
+    },
+    "concentration": {
+      "available": false
+    }
+  },
+  "stats": {
+    "points": 721,
+    "sufficient": true,
+    "volatility_pct": 1.05,
+    "max_drawdown_pct": -42.67,
+    "period_change_pct": -34.81,
+    "worst_step_pct": -9.35,
+    "best_step_pct": 4.36,
+    "volume_median": 22299438.89825,
+    "volume_max": 46687919.39784723,
+    "volume_spike_ratio": 2.09,
+    "volume_last_vs_median": 0.58
+  },
+  "comparables": [
+    {
+      "category": "Meme",
+      "category_market_cap_usd": 17017661552.588375,
+      "category_volume_24h_usd": 1083445506.2319179,
+      "category_change_24h_pct": -2.7700421472111496
+    }
+  ],
+  "errors": [
+    "solana rpc holders: Solana RPC failed after retries: HTTP Error 403: Forbidden"
+  ],
+  "assessment": {
+    "risk_score": 12.0,
+    "verdict": "LOW RISK (with data gaps \u2014 see report)",
+    "components": {
+      "liquidity": {
+        "points": 5.0,
+        "max": 30,
+        "notes": [
+          "DEX reserves under $1M"
+        ]
+      },
+      "holder_concentration": {
+        "points": 0.0,
+        "max": 20,
+        "notes": []
+      },
+      "authority": {
+        "points": 0.0,
+        "max": 20,
+        "notes": [
+          "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+          "Freeze authority revoked"
+        ]
+      },
+      "volatility_anomaly": {
+        "points": 3.0,
+        "max": 20,
+        "notes": [
+          "Drawdown worse than -40% within 30d"
+        ]
+      },
+      "maturity": {
+        "points": 4.0,
+        "max": 10,
+        "notes": [
+          "Down >90% from ATH"
+        ]
+      }
+    },
+    "flags": [],
+    "data_gaps": [
+      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)"
+    ],
+    "evidence": [
+      {
+        "metric": "DEX liquidity (total reserve, USD)",
+        "value": 629729,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      },
+      {
+        "metric": "DEX 24h volume / DEX liquidity",
+        "value": 0.57,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      },
+      {
+        "metric": "Mint authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "Freeze authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "30d volatility (per-step stdev, %)",
+        "value": 1.05,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "30d max drawdown (%)",
+        "value": -42.67,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "30d price change (%)",
+        "value": -34.81,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "Volume spike ratio (max/median, 30d)",
+        "value": 2.09,
+        "source": "CoinGecko market_chart volumes"
+      },
+      {
+        "metric": "Market-cap rank",
+        "value": 161,
+        "source": "CoinGecko coin data"
+      },
+      {
+        "metric": "Drawdown from all-time high (%)",
+        "value": -96.8,
+        "source": "CoinGecko market data"
+      },
+      {
+        "metric": "Fully diluted valuation, onchain (USD)",
+        "value": 162581489,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      }
+    ],
+    "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+  },
+  "runtime_s": 36.6,
+  "api_usage": {
+    "coingecko_calls": 0,
+    "cache_hits": 18,
+    "tier": "public"
+  },
+  "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+}

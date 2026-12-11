@@ -1,0 +1,351 @@
+[
+  {
+    "pool": "ONE / SOL",
+    "reserve_usd": "158.299160511457",
+    "created_at": "2026-12-11T14:10:52Z",
+    "base_mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+    "report": {
+      "query": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+      "resolved": {
+        "coin_id": null,
+        "mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+        "name": null,
+        "symbol": null,
+        "via": "mint address (no CoinGecko listing)"
+      },
+      "generated_at_utc": "2026-12-11T14:12:59+00:00",
+      "market": {},
+      "onchain": {
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "pools_found": 1,
+        "total_reserve_usd": 195.6,
+        "dex_volume_24h_usd": 578.39,
+        "top_pools": [
+          {
+            "pool": "ONE / SOL",
+            "dex": "pump-fun",
+            "reserve_usd": 195.5968,
+            "volume_24h_usd": 578.391622995,
+            "price_change_24h_pct": "-84.75"
+          }
+        ],
+        "token_price_usd": 7.095708339e-07,
+        "fdv_usd": 1419.1416678218,
+        "total_supply_onchain": "2000000000000000.0"
+      },
+      "chain": {
+        "mint": {
+          "found": false
+        }
+      },
+      "stats": {},
+      "chart": null,
+      "comparables": [],
+      "errors": [
+        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+      ],
+      "assessment": {
+        "risk_score": 34.0,
+        "verdict": "MODERATE RISK (with data gaps \u2014 see report)",
+        "components": {
+          "liquidity": {
+            "points": 26.0,
+            "max": 30,
+            "notes": [
+              "DEX reserves under $10k \u2014 exits can move price violently",
+              "DEX 24h volume >1.5x DEX liquidity \u2014 elevated churn"
+            ]
+          },
+          "holder_concentration": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "authority": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "volatility_anomaly": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "maturity": {
+            "points": 8.0,
+            "max": 10,
+            "notes": [
+              "No market-cap rank \u2014 unranked/micro-cap",
+              "FDV under $10k \u2014 micro-cap, exit liquidity is fragile"
+            ]
+          }
+        },
+        "flags": [
+          "MICRO_FDV"
+        ],
+        "data_gaps": [
+          "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
+          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
+          "Price history too short for volatility analysis (<5 data points)"
+        ],
+        "evidence": [
+          {
+            "metric": "DEX liquidity (total reserve, USD)",
+            "value": 196,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "DEX 24h volume / DEX liquidity",
+            "value": 2.96,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "Fully diluted valuation, onchain (USD)",
+            "value": 1419,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          }
+        ],
+        "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+      },
+      "runtime_s": 51.2,
+      "api_usage": {
+        "coingecko_calls": 14,
+        "cache_hits": 7,
+        "tier": "public"
+      },
+      "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+    }
+  },
+  {
+    "pool": "SRS / SOL",
+    "reserve_usd": "347.599627115115",
+    "created_at": "2026-12-11T14:10:51Z",
+    "base_mint": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+    "report": {
+      "query": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+      "resolved": {
+        "coin_id": null,
+        "mint": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+        "name": null,
+        "symbol": null,
+        "via": "mint address (no CoinGecko listing)"
+      },
+      "generated_at_utc": "2026-12-11T14:13:48+00:00",
+      "market": {},
+      "onchain": {
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "pools_found": 1,
+        "total_reserve_usd": 435.87,
+        "dex_volume_24h_usd": 162.15,
+        "top_pools": [
+          {
+            "pool": "SRS / SOL",
+            "dex": "pump-fun",
+            "reserve_usd": 435.8718,
+            "volume_24h_usd": 162.1497728624,
+            "price_change_24h_pct": "-65.02"
+          }
+        ],
+        "token_price_usd": 5.81701006e-07,
+        "fdv_usd": 1163.4020119262,
+        "total_supply_onchain": "2000000000000000.0"
+      },
+      "chain": {
+        "mint": {
+          "found": false
+        }
+      },
+      "stats": {},
+      "chart": null,
+      "comparables": [],
+      "errors": [
+        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+      ],
+      "assessment": {
+        "risk_score": 30.0,
+        "verdict": "MODERATE RISK (with data gaps \u2014 see report)",
+        "components": {
+          "liquidity": {
+            "points": 22.0,
+            "max": 30,
+            "notes": [
+              "DEX reserves under $10k \u2014 exits can move price violently"
+            ]
+          },
+          "holder_concentration": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "authority": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "volatility_anomaly": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "maturity": {
+            "points": 8.0,
+            "max": 10,
+            "notes": [
+              "No market-cap rank \u2014 unranked/micro-cap",
+              "FDV under $10k \u2014 micro-cap, exit liquidity is fragile"
+            ]
+          }
+        },
+        "flags": [
+          "MICRO_FDV"
+        ],
+        "data_gaps": [
+          "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
+          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
+          "Price history too short for volatility analysis (<5 data points)"
+        ],
+        "evidence": [
+          {
+            "metric": "DEX liquidity (total reserve, USD)",
+            "value": 436,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "DEX 24h volume / DEX liquidity",
+            "value": 0.37,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "Fully diluted valuation, onchain (USD)",
+            "value": 1163,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          }
+        ],
+        "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+      },
+      "runtime_s": 49.0,
+      "api_usage": {
+        "coingecko_calls": 16,
+        "cache_hits": 7,
+        "tier": "public"
+      },
+      "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+    }
+  },
+  {
+    "pool": "Neymar / SOL",
+    "reserve_usd": "1686.75679210025",
+    "created_at": "2026-12-11T14:10:51Z",
+    "base_mint": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+    "report": {
+      "query": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+      "resolved": {
+        "coin_id": null,
+        "mint": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+        "name": null,
+        "symbol": null,
+        "via": "mint address (no CoinGecko listing)"
+      },
+      "generated_at_utc": "2026-12-11T14:14:32+00:00",
+      "market": {},
+      "onchain": {
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "pools_found": 1,
+        "total_reserve_usd": 1278.37,
+        "dex_volume_24h_usd": 74.82,
+        "top_pools": [
+          {
+            "pool": "Neymar / SOL",
+            "dex": "pump-fun",
+            "reserve_usd": 1278.3669,
+            "volume_24h_usd": 74.8184619493,
+            "price_change_24h_pct": "0.94"
+          }
+        ],
+        "token_price_usd": 1.616763916e-06,
+        "fdv_usd": 3233.5278310761,
+        "total_supply_onchain": "2000000000000000.0"
+      },
+      "chain": {
+        "mint": {
+          "found": false
+        }
+      },
+      "stats": {},
+      "chart": null,
+      "comparables": [],
+      "errors": [
+        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+      ],
+      "assessment": {
+        "risk_score": 30.0,
+        "verdict": "MODERATE RISK (with data gaps \u2014 see report)",
+        "components": {
+          "liquidity": {
+            "points": 22.0,
+            "max": 30,
+            "notes": [
+              "DEX reserves under $10k \u2014 exits can move price violently"
+            ]
+          },
+          "holder_concentration": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "authority": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "volatility_anomaly": {
+            "points": 0.0,
+            "max": 20,
+            "notes": []
+          },
+          "maturity": {
+            "points": 8.0,
+            "max": 10,
+            "notes": [
+              "No market-cap rank \u2014 unranked/micro-cap",
+              "FDV under $10k \u2014 micro-cap, exit liquidity is fragile"
+            ]
+          }
+        },
+        "flags": [
+          "MICRO_FDV"
+        ],
+        "data_gaps": [
+          "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
+          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
+          "Price history too short for volatility analysis (<5 data points)"
+        ],
+        "evidence": [
+          {
+            "metric": "DEX liquidity (total reserve, USD)",
+            "value": 1278,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "DEX 24h volume / DEX liquidity",
+            "value": 0.06,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          },
+          {
+            "metric": "Fully diluted valuation, onchain (USD)",
+            "value": 3234,
+            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+          }
+        ],
+        "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+      },
+      "runtime_s": 44.3,
+      "api_usage": {
+        "coingecko_calls": 18,
+        "cache_hits": 7,
+        "tier": "public"
+      },
+      "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+    }
+  }
+]

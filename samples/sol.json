@@ -1,0 +1,232 @@
+{
+  "query": "solana",
+  "resolved": {
+    "coin_id": "solana",
+    "mint": "So11111111111111111111111111111111111111112",
+    "name": "Solana",
+    "symbol": "SOL",
+    "via": "coin id"
+  },
+  "generated_at_utc": "2026-12-11T14:15:19+00:00",
+  "market": {
+    "price_usd": 57.0,
+    "market_cap_usd": 33870374664.0,
+    "total_volume_usd": 2360878090.0,
+    "market_cap_rank": 7,
+    "ath_change_pct": -80.56556,
+    "price_change_24h_pct": -5.65475,
+    "price_change_7d_pct": -13.62023,
+    "price_change_30d_pct": -32.53326,
+    "circulating_supply": 594180714.9742007,
+    "total_supply": 639073557.9181278,
+    "categories": [
+      "Smart Contract Platform",
+      "Solana Ecosystem",
+      "Layer 1 (L1)",
+      "FTX Holdings",
+      "Multicoin Capital Portfolio",
+      "Proof of Stake (PoS)",
+      "Alameda Research Portfolio",
+      "Andreessen Horowitz (a16z) Portfolio",
+      "GMCI Layer 1 Index",
+      "GMCI 30 Index",
+      "Delphi Ventures Portfolio",
+      "GMCI Index",
+      "Polychain Capital Portfolio",
+      "Made in USA",
+      "Coinbase 50 Index",
+      "CoinList Launchpad"
+    ]
+  },
+  "onchain": {
+    "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+    "pools_found": 20,
+    "total_reserve_usd": 4550167330.47,
+    "dex_volume_24h_usd": 113776832.06,
+    "top_pools": [
+      {
+        "pool": "MONERO / SOL",
+        "dex": "raydium-clmm",
+        "reserve_usd": 1815579871.8027,
+        "volume_24h_usd": 6349937.97670002,
+        "price_change_24h_pct": "-2.86"
+      },
+      {
+        "pool": "MONERO / SOL",
+        "dex": "raydium-clmm",
+        "reserve_usd": 1667643739.4097,
+        "volume_24h_usd": 6790301.57312345,
+        "price_change_24h_pct": "-3.13"
+      },
+      {
+        "pool": "MONERO / SOL",
+        "dex": "raydium-clmm",
+        "reserve_usd": 902165992.9466,
+        "volume_24h_usd": 6839347.06793288,
+        "price_change_24h_pct": "-4.68"
+      },
+      {
+        "pool": "SOL / USDC",
+        "dex": "orca",
+        "reserve_usd": 14025804.5083,
+        "volume_24h_usd": 55459928.3592399,
+        "price_change_24h_pct": "-5.63"
+      },
+      {
+        "pool": "QBTC / SOL",
+        "dex": "raydium-clmm",
+        "reserve_usd": 119431937.4255,
+        "volume_24h_usd": 1005815.99973042,
+        "price_change_24h_pct": "-5.7"
+      }
+    ],
+    "token_price_usd": 57.3798260666,
+    "fdv_usd": 808219236.848273,
+    "total_supply_onchain": "14085425004778212.0"
+  },
+  "chain": {
+    "mint": {
+      "found": true,
+      "program": "spl-token",
+      "mint_authority": null,
+      "freeze_authority": null,
+      "supply_raw": "0",
+      "decimals": 9,
+      "is_initialized": true
+    },
+    "concentration": {
+      "available": false
+    }
+  },
+  "stats": {
+    "points": 720,
+    "sufficient": true,
+    "volatility_pct": 0.95,
+    "max_drawdown_pct": -36.74,
+    "period_change_pct": -32.13,
+    "worst_step_pct": -6.79,
+    "best_step_pct": 5.88,
+    "volume_median": 2811215229.865875,
+    "volume_max": 10679556057.85295,
+    "volume_spike_ratio": 3.8,
+    "volume_last_vs_median": 0.84
+  },
+  "comparables": [
+    {
+      "category": "Smart Contract Platform",
+      "category_market_cap_usd": 1386600348178.8398,
+      "category_volume_24h_usd": 46675271535.23746,
+      "category_change_24h_pct": -2.850331095855235
+    }
+  ],
+  "errors": [
+    "solana rpc holders: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+  ],
+  "assessment": {
+    "risk_score": 2.0,
+    "verdict": "LOW RISK (with data gaps \u2014 see report)",
+    "components": {
+      "liquidity": {
+        "points": 0.0,
+        "max": 30,
+        "notes": [
+          "DEX reserves above $1M"
+        ]
+      },
+      "holder_concentration": {
+        "points": 0.0,
+        "max": 20,
+        "notes": []
+      },
+      "authority": {
+        "points": 0.0,
+        "max": 20,
+        "notes": [
+          "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+          "Freeze authority revoked"
+        ]
+      },
+      "volatility_anomaly": {
+        "points": 0.0,
+        "max": 20,
+        "notes": []
+      },
+      "maturity": {
+        "points": 2.0,
+        "max": 10,
+        "notes": [
+          "Down >75% from ATH"
+        ]
+      }
+    },
+    "flags": [],
+    "data_gaps": [
+      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)"
+    ],
+    "evidence": [
+      {
+        "metric": "DEX liquidity (total reserve, USD)",
+        "value": 4550167330,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      },
+      {
+        "metric": "DEX 24h volume / DEX liquidity",
+        "value": 0.03,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      },
+      {
+        "metric": "Mint authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "Freeze authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "30d volatility (per-step stdev, %)",
+        "value": 0.95,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "30d max drawdown (%)",
+        "value": -36.74,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "30d price change (%)",
+        "value": -32.13,
+        "source": "CoinGecko market_chart 30d"
+      },
+      {
+        "metric": "Volume spike ratio (max/median, 30d)",
+        "value": 3.8,
+        "source": "CoinGecko market_chart volumes"
+      },
+      {
+        "metric": "Market-cap rank",
+        "value": 7,
+        "source": "CoinGecko coin data"
+      },
+      {
+        "metric": "Drawdown from all-time high (%)",
+        "value": -80.6,
+        "source": "CoinGecko market data"
+      },
+      {
+        "metric": "Fully diluted valuation, onchain (USD)",
+        "value": 808219237,
+        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+      }
+    ],
+    "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+  },
+  "runtime_s": 42.4,
+  "api_usage": {
+    "coingecko_calls": 0,
+    "cache_hits": 6,
+    "tier": "public"
+  },
+  "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+}
