@@ -7,18 +7,18 @@
     "symbol": "SOL",
     "via": "coin id"
   },
-  "generated_at_utc": "2026-12-11T14:15:19+00:00",
+  "generated_at_utc": "2026-12-11T17:10:28+00:00",
   "market": {
-    "price_usd": 57.0,
-    "market_cap_usd": 33870374664.0,
-    "total_volume_usd": 2360878090.0,
+    "price_usd": 56.91,
+    "market_cap_usd": 33815827339.0,
+    "total_volume_usd": 2615621880.0,
     "market_cap_rank": 7,
-    "ath_change_pct": -80.56556,
-    "price_change_24h_pct": -5.65475,
-    "price_change_7d_pct": -13.62023,
-    "price_change_30d_pct": -32.53326,
-    "circulating_supply": 594180714.9742007,
-    "total_supply": 639073557.9181278,
+    "ath_change_pct": -80.59685,
+    "price_change_24h_pct": -4.07981,
+    "price_change_7d_pct": -11.46364,
+    "price_change_30d_pct": -32.90326,
+    "circulating_supply": 594180647.4954864,
+    "total_supply": 639073502.0169392,
     "categories": [
       "Smart Contract Platform",
       "Solana Ecosystem",
@@ -39,50 +39,50 @@
     ]
   },
   "onchain": {
-    "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+    "source": "CoinGecko onchain API",
     "pools_found": 20,
-    "total_reserve_usd": 4550167330.47,
-    "dex_volume_24h_usd": 113776832.06,
+    "total_reserve_usd": 4533358655.56,
+    "dex_volume_24h_usd": 111904584.17,
     "top_pools": [
       {
         "pool": "MONERO / SOL",
         "dex": "raydium-clmm",
-        "reserve_usd": 1815579871.8027,
-        "volume_24h_usd": 6349937.97670002,
-        "price_change_24h_pct": "-2.86"
+        "reserve_usd": 1654615837.6898,
+        "volume_24h_usd": 8690089.06704647,
+        "price_change_24h_pct": "-3.75"
       },
       {
         "pool": "MONERO / SOL",
         "dex": "raydium-clmm",
-        "reserve_usd": 1667643739.4097,
-        "volume_24h_usd": 6790301.57312345,
-        "price_change_24h_pct": "-3.13"
+        "reserve_usd": 1813203654.4,
+        "volume_24h_usd": 6348090.4272688,
+        "price_change_24h_pct": "-4.77"
       },
       {
         "pool": "MONERO / SOL",
         "dex": "raydium-clmm",
-        "reserve_usd": 902165992.9466,
-        "volume_24h_usd": 6839347.06793288,
-        "price_change_24h_pct": "-4.68"
+        "reserve_usd": 901177597.5287,
+        "volume_24h_usd": 5585207.97694562,
+        "price_change_24h_pct": "-4.78"
       },
       {
         "pool": "SOL / USDC",
         "dex": "orca",
-        "reserve_usd": 14025804.5083,
-        "volume_24h_usd": 55459928.3592399,
-        "price_change_24h_pct": "-5.63"
+        "reserve_usd": 14105933.2692,
+        "volume_24h_usd": 53432315.8016997,
+        "price_change_24h_pct": "-4.02"
       },
       {
-        "pool": "QBTC / SOL",
+        "pool": "TWO / SOL",
         "dex": "raydium-clmm",
-        "reserve_usd": 119431937.4255,
-        "volume_24h_usd": 1005815.99973042,
-        "price_change_24h_pct": "-5.7"
+        "reserve_usd": 11570179.8643,
+        "volume_24h_usd": 7158547.65563518,
+        "price_change_24h_pct": "-0.52"
       }
     ],
-    "token_price_usd": 57.3798260666,
-    "fdv_usd": 808219236.848273,
-    "total_supply_onchain": "14085425004778212.0"
+    "token_price_usd": 56.9338098426,
+    "fdv_usd": 801747136.934781,
+    "total_supply_onchain": "14082091803637372.0"
   },
   "chain": {
     "mint": {
@@ -95,36 +95,41 @@
       "is_initialized": true
     },
     "concentration": {
-      "available": false
+      "available": true,
+      "accounts_seen": 10,
+      "top1_pct": 30.0,
+      "top5_pct": 49.63,
+      "top10_pct": 59.61,
+      "caveat": "From CoinGecko onchain API top holders."
     }
   },
   "stats": {
-    "points": 720,
+    "points": 721,
     "sufficient": true,
     "volatility_pct": 0.95,
     "max_drawdown_pct": -36.74,
-    "period_change_pct": -32.13,
+    "period_change_pct": -32.91,
     "worst_step_pct": -6.79,
     "best_step_pct": 5.88,
-    "volume_median": 2811215229.865875,
+    "volume_median": 2804120668.7676644,
     "volume_max": 10679556057.85295,
-    "volume_spike_ratio": 3.8,
-    "volume_last_vs_median": 0.84
+    "volume_spike_ratio": 3.81,
+    "volume_last_vs_median": 0.93
   },
   "comparables": [
     {
       "category": "Smart Contract Platform",
-      "category_market_cap_usd": 1386600348178.8398,
-      "category_volume_24h_usd": 46675271535.23746,
-      "category_change_24h_pct": -2.850331095855235
+      "category_market_cap_usd": 1386833074479.9778,
+      "category_volume_24h_usd": 48080322077.55171,
+      "category_change_24h_pct": -1.8455820176979025
     }
   ],
   "errors": [
     "solana rpc holders: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
   ],
   "assessment": {
-    "risk_score": 2.0,
-    "verdict": "LOW RISK (with data gaps \u2014 see report)",
+    "risk_score": 9.0,
+    "verdict": "LOW RISK",
     "components": {
       "liquidity": {
         "points": 0.0,
@@ -134,9 +139,12 @@
         ]
       },
       "holder_concentration": {
-        "points": 0.0,
+        "points": 7.0,
         "max": 20,
-        "notes": []
+        "notes": [
+          "Top 10 accounts hold >=40% of supply",
+          "From CoinGecko onchain API top holders."
+        ]
       },
       "authority": {
         "points": 0.0,
@@ -160,19 +168,27 @@
       }
     },
     "flags": [],
-    "data_gaps": [
-      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)"
-    ],
+    "data_gaps": [],
     "evidence": [
       {
         "metric": "DEX liquidity (total reserve, USD)",
-        "value": 4550167330,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 4533358656,
+        "source": "CoinGecko onchain API"
       },
       {
         "metric": "DEX 24h volume / DEX liquidity",
-        "value": 0.03,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 0.02,
+        "source": "CoinGecko onchain API"
+      },
+      {
+        "metric": "Top-10 token accounts share (%)",
+        "value": 59.61,
+        "source": "Solana RPC getTokenLargestAccounts"
+      },
+      {
+        "metric": "Top-1 token account share (%)",
+        "value": 30.0,
+        "source": "Solana RPC getTokenLargestAccounts"
       },
       {
         "metric": "Mint authority",
@@ -196,12 +212,12 @@
       },
       {
         "metric": "30d price change (%)",
-        "value": -32.13,
+        "value": -32.91,
         "source": "CoinGecko market_chart 30d"
       },
       {
         "metric": "Volume spike ratio (max/median, 30d)",
-        "value": 3.8,
+        "value": 3.81,
         "source": "CoinGecko market_chart volumes"
       },
       {
@@ -216,17 +232,17 @@
       },
       {
         "metric": "Fully diluted valuation, onchain (USD)",
-        "value": 808219237,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 801747137,
+        "source": "CoinGecko onchain API"
       }
     ],
     "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
   },
-  "runtime_s": 42.4,
+  "runtime_s": 44.6,
   "api_usage": {
-    "coingecko_calls": 0,
+    "coingecko_calls": 1,
     "cache_hits": 6,
-    "tier": "public"
+    "tier": "pro"
   },
   "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
 }

@@ -1,0 +1,128 @@
+{
+  "query": "F1EZdSW8kt3whR9VWb2QghyCboxT5QRA1nLCXYfupump",
+  "resolved": {
+    "coin_id": null,
+    "mint": "F1EZdSW8kt3whR9VWb2QghyCboxT5QRA1nLCXYfupump",
+    "name": null,
+    "symbol": null,
+    "via": "mint address (no CoinGecko listing)"
+  },
+  "generated_at_utc": "2026-12-11T17:12:17+00:00",
+  "market": {},
+  "onchain": {
+    "source": "CoinGecko onchain API",
+    "pools_found": 1,
+    "total_reserve_usd": 3430.8,
+    "dex_volume_24h_usd": 2206.18,
+    "top_pools": [
+      {
+        "pool": "MOG / SOL",
+        "dex": "pump-fun",
+        "reserve_usd": 3430.80362601684,
+        "volume_24h_usd": 2206.1837315048,
+        "price_change_24h_pct": "260.62"
+      }
+    ],
+    "token_price_usd": 1.292447144e-05,
+    "fdv_usd": 12924.4714377326,
+    "total_supply_onchain": "1000000000000000.0"
+  },
+  "chain": {
+    "mint": {
+      "found": true,
+      "program": "spl-token-2022",
+      "mint_authority": null,
+      "freeze_authority": null,
+      "supply_raw": "1000000000000000",
+      "decimals": 6,
+      "is_initialized": true
+    },
+    "concentration": {
+      "available": false
+    }
+  },
+  "stats": {},
+  "comparables": [],
+  "errors": [
+    "solana rpc holders: Solana RPC failed after retries: Remote end closed connection without response"
+  ],
+  "assessment": {
+    "risk_score": 28.0,
+    "verdict": "MODERATE RISK (with data gaps \u2014 see report)",
+    "components": {
+      "liquidity": {
+        "points": 22.0,
+        "max": 30,
+        "notes": [
+          "DEX reserves under $10k \u2014 exits can move price violently"
+        ]
+      },
+      "holder_concentration": {
+        "points": 0.0,
+        "max": 20,
+        "notes": []
+      },
+      "authority": {
+        "points": 0.0,
+        "max": 20,
+        "notes": [
+          "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+          "Freeze authority revoked"
+        ]
+      },
+      "volatility_anomaly": {
+        "points": 0.0,
+        "max": 20,
+        "notes": []
+      },
+      "maturity": {
+        "points": 6.0,
+        "max": 10,
+        "notes": [
+          "No market-cap rank \u2014 unranked/micro-cap",
+          "FDV under $100k \u2014 very small"
+        ]
+      }
+    },
+    "flags": [],
+    "data_gaps": [
+      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
+      "Price history too short for volatility analysis (<5 data points)"
+    ],
+    "evidence": [
+      {
+        "metric": "DEX liquidity (total reserve, USD)",
+        "value": 3431,
+        "source": "CoinGecko onchain API"
+      },
+      {
+        "metric": "DEX 24h volume / DEX liquidity",
+        "value": 0.64,
+        "source": "CoinGecko onchain API"
+      },
+      {
+        "metric": "Mint authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "Freeze authority",
+        "value": "revoked (null)",
+        "source": "Solana RPC getAccountInfo (mint account)"
+      },
+      {
+        "metric": "Fully diluted valuation, onchain (USD)",
+        "value": 12924,
+        "source": "CoinGecko onchain API"
+      }
+    ],
+    "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
+  },
+  "runtime_s": 38.7,
+  "api_usage": {
+    "coingecko_calls": 3,
+    "cache_hits": 22,
+    "tier": "pro"
+  },
+  "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
+}

@@ -7,16 +7,16 @@
     "symbol": "JUP",
     "via": "coin id"
   },
-  "generated_at_utc": "2026-12-11T14:15:55+00:00",
+  "generated_at_utc": "2026-12-11T17:11:01+00:00",
   "market": {
-    "price_usd": 0.189948,
-    "market_cap_usd": 630507789.0,
-    "total_volume_usd": 35830549.0,
+    "price_usd": 0.188949,
+    "market_cap_usd": 627191465.0,
+    "total_volume_usd": 35458423.0,
     "market_cap_rank": 82,
-    "ath_change_pct": -90.50266,
-    "price_change_24h_pct": -6.34134,
-    "price_change_7d_pct": -16.71017,
-    "price_change_30d_pct": -27.07677,
+    "ath_change_pct": -90.55261,
+    "price_change_24h_pct": -5.14308,
+    "price_change_7d_pct": -14.27857,
+    "price_change_30d_pct": -28.74605,
     "circulating_supply": 3319369204.37,
     "total_supply": 6861485414.130972,
     "categories": [
@@ -34,50 +34,50 @@
     ]
   },
   "onchain": {
-    "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+    "source": "CoinGecko onchain API",
     "pools_found": 20,
-    "total_reserve_usd": 2723515.34,
-    "dex_volume_24h_usd": 2238911.33,
+    "total_reserve_usd": 2569706.58,
+    "dex_volume_24h_usd": 2243094.66,
     "top_pools": [
       {
         "pool": "JUP / SOL",
         "dex": "meteora",
-        "reserve_usd": 1319446.6089,
-        "volume_24h_usd": 657855.381864565,
-        "price_change_24h_pct": "-5.37"
+        "reserve_usd": 1302592.5344,
+        "volume_24h_usd": 684091.527437122,
+        "price_change_24h_pct": "-4.31"
       },
       {
         "pool": "JUP / SOL",
         "dex": "orca",
-        "reserve_usd": 404121.6595,
-        "volume_24h_usd": 1076523.01203857,
-        "price_change_24h_pct": "-6.42"
+        "reserve_usd": 403947.0806,
+        "volume_24h_usd": 1019968.17931116,
+        "price_change_24h_pct": "-5.26"
       },
       {
         "pool": "JUP / USDC",
         "dex": "meteora",
-        "reserve_usd": 172465.0372,
-        "volume_24h_usd": 90209.0912163802,
-        "price_change_24h_pct": "-6.55"
-      },
-      {
-        "pool": "JUP / USDC",
-        "dex": "zerofi",
-        "reserve_usd": 55996.0848,
-        "volume_24h_usd": 193906.215745309,
-        "price_change_24h_pct": "-6.75"
+        "reserve_usd": 172642.6933,
+        "volume_24h_usd": 85972.4786742094,
+        "price_change_24h_pct": "-5.55"
       },
       {
         "pool": "JUP / JitoSOL",
         "dex": "meteora",
-        "reserve_usd": 285548.8969,
-        "volume_24h_usd": 30660.968547116,
-        "price_change_24h_pct": "-2.39"
+        "reserve_usd": 282069.261,
+        "volume_24h_usd": 48089.6412037572,
+        "price_change_24h_pct": "-2.78"
+      },
+      {
+        "pool": "JUP / USDC",
+        "dex": "zerofi",
+        "reserve_usd": 56075.316,
+        "volume_24h_usd": 172018.555055682,
+        "price_change_24h_pct": "-5.98"
       }
     ],
-    "token_price_usd": 0.1910028424,
-    "fdv_usd": 1310563200.73413,
-    "total_supply_onchain": "6861485326920008.0"
+    "token_price_usd": 0.1902788118,
+    "fdv_usd": 1305595275.47306,
+    "total_supply_onchain": "6861485326770315.0"
   },
   "chain": {
     "mint": {
@@ -85,12 +85,17 @@
       "program": "spl-token",
       "mint_authority": null,
       "freeze_authority": null,
-      "supply_raw": "6861485326920008",
+      "supply_raw": "6861485326770315",
       "decimals": 6,
       "is_initialized": true
     },
     "concentration": {
-      "available": false
+      "available": true,
+      "accounts_seen": 10,
+      "top1_pct": 24.78,
+      "top5_pct": 57.1,
+      "top10_pct": 64.71,
+      "caveat": "From CoinGecko onchain API top holders."
     }
   },
   "stats": {
@@ -98,28 +103,28 @@
     "sufficient": true,
     "volatility_pct": 1.27,
     "max_drawdown_pct": -36.5,
-    "period_change_pct": -27.18,
+    "period_change_pct": -28.69,
     "worst_step_pct": -8.97,
     "best_step_pct": 5.64,
-    "volume_median": 54533375.71865444,
+    "volume_median": 54442443.03621238,
     "volume_max": 83808408.23747513,
     "volume_spike_ratio": 1.54,
-    "volume_last_vs_median": 0.66
+    "volume_last_vs_median": 0.65
   },
   "comparables": [
     {
       "category": "Decentralized Exchange (DEX)",
-      "category_market_cap_usd": 22439810990.675392,
-      "category_volume_24h_usd": 1409814048.771569,
-      "category_change_24h_pct": -5.807160079284131
+      "category_market_cap_usd": 22292136279.36546,
+      "category_volume_24h_usd": 1398915870.8014138,
+      "category_change_24h_pct": -5.3279571945094935
     }
   ],
   "errors": [
     "solana rpc holders: Solana RPC failed after retries: HTTP Error 403: Forbidden"
   ],
   "assessment": {
-    "risk_score": 4.0,
-    "verdict": "LOW RISK (with data gaps \u2014 see report)",
+    "risk_score": 16.0,
+    "verdict": "LOW RISK",
     "components": {
       "liquidity": {
         "points": 0.0,
@@ -129,9 +134,12 @@
         ]
       },
       "holder_concentration": {
-        "points": 0.0,
+        "points": 12.0,
         "max": 20,
-        "notes": []
+        "notes": [
+          "Top 10 accounts hold >=60% of supply",
+          "From CoinGecko onchain API top holders."
+        ]
       },
       "authority": {
         "points": 0.0,
@@ -155,19 +163,27 @@
       }
     },
     "flags": [],
-    "data_gaps": [
-      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)"
-    ],
+    "data_gaps": [],
     "evidence": [
       {
         "metric": "DEX liquidity (total reserve, USD)",
-        "value": 2723515,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 2569707,
+        "source": "CoinGecko onchain API"
       },
       {
         "metric": "DEX 24h volume / DEX liquidity",
-        "value": 0.82,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 0.87,
+        "source": "CoinGecko onchain API"
+      },
+      {
+        "metric": "Top-10 token accounts share (%)",
+        "value": 64.71,
+        "source": "Solana RPC getTokenLargestAccounts"
+      },
+      {
+        "metric": "Top-1 token account share (%)",
+        "value": 24.78,
+        "source": "Solana RPC getTokenLargestAccounts"
       },
       {
         "metric": "Mint authority",
@@ -191,7 +207,7 @@
       },
       {
         "metric": "30d price change (%)",
-        "value": -27.18,
+        "value": -28.69,
         "source": "CoinGecko market_chart 30d"
       },
       {
@@ -206,22 +222,22 @@
       },
       {
         "metric": "Drawdown from all-time high (%)",
-        "value": -90.5,
+        "value": -90.6,
         "source": "CoinGecko market data"
       },
       {
         "metric": "Fully diluted valuation, onchain (USD)",
-        "value": 1310563201,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 1305595275,
+        "source": "CoinGecko onchain API"
       }
     ],
     "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
   },
-  "runtime_s": 35.4,
+  "runtime_s": 33.3,
   "api_usage": {
-    "coingecko_calls": 0,
+    "coingecko_calls": 2,
     "cache_hits": 12,
-    "tier": "public"
+    "tier": "pro"
   },
   "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
 }

@@ -7,18 +7,18 @@
     "symbol": "BONK",
     "via": "coin id"
   },
-  "generated_at_utc": "2026-12-11T14:16:31+00:00",
+  "generated_at_utc": "2026-12-11T17:11:39+00:00",
   "market": {
-    "price_usd": 1.85e-06,
-    "market_cap_usd": 163200503.0,
-    "total_volume_usd": 12992453.0,
+    "price_usd": 1.86e-06,
+    "market_cap_usd": 163436571.0,
+    "total_volume_usd": 12959921.0,
     "market_cap_rank": 161,
-    "ath_change_pct": -96.81602,
-    "price_change_24h_pct": -1.96655,
-    "price_change_7d_pct": -7.9642,
-    "price_change_30d_pct": -34.86897,
-    "circulating_supply": 87994253900403.86,
-    "total_supply": 87994253900403.86,
+    "ath_change_pct": -96.81142,
+    "price_change_24h_pct": -1.23804,
+    "price_change_7d_pct": -6.52213,
+    "price_change_30d_pct": -34.68809,
+    "circulating_supply": 87994253809797.88,
+    "total_supply": 87994253895402.02,
     "categories": [
       "BNB Chain Ecosystem",
       "Solana Ecosystem",
@@ -39,50 +39,50 @@
     ]
   },
   "onchain": {
-    "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+    "source": "CoinGecko onchain API",
     "pools_found": 20,
-    "total_reserve_usd": 629728.81,
-    "dex_volume_24h_usd": 359005.24,
+    "total_reserve_usd": 628618.86,
+    "dex_volume_24h_usd": 349004.44,
     "top_pools": [
       {
         "pool": "Bonk / SOL",
         "dex": "orca",
-        "reserve_usd": 179512.6163,
-        "volume_24h_usd": 159688.75728083,
-        "price_change_24h_pct": "-1.9"
+        "reserve_usd": 179520.975,
+        "volume_24h_usd": 157203.170338657,
+        "price_change_24h_pct": "-1.03"
       },
       {
         "pool": "Bonk / USDC",
         "dex": "meteora",
-        "reserve_usd": 187930.7688,
-        "volume_24h_usd": 131470.524413173,
-        "price_change_24h_pct": "-2.54"
+        "reserve_usd": 187812.4862,
+        "volume_24h_usd": 121601.676249972,
+        "price_change_24h_pct": "-2.35"
       },
       {
         "pool": "Bonk / USDC",
         "dex": "zerofi",
-        "reserve_usd": 56787.3102,
-        "volume_24h_usd": 30828.3953562206,
-        "price_change_24h_pct": "-2.95"
+        "reserve_usd": 56851.9575,
+        "volume_24h_usd": 34889.144105423,
+        "price_change_24h_pct": "-1.06"
       },
       {
         "pool": "Bonk / SOL",
         "dex": "meteora",
-        "reserve_usd": 29691.0262,
-        "volume_24h_usd": 6414.365118763,
-        "price_change_24h_pct": "-1.02"
+        "reserve_usd": 29438.4609,
+        "volume_24h_usd": 6331.9133654423,
+        "price_change_24h_pct": "-1.06"
       },
       {
         "pool": "Bonk / SOL",
         "dex": "orca",
-        "reserve_usd": 44527.3376,
-        "volume_24h_usd": 2937.5703783525,
-        "price_change_24h_pct": "-2.27"
+        "reserve_usd": 44232.5261,
+        "volume_24h_usd": 2862.7839180599,
+        "price_change_24h_pct": "-1.82"
       }
     ],
-    "token_price_usd": 1.847637563e-06,
-    "fdv_usd": 162581488.859393,
-    "total_supply_onchain": "8799425389540201365.0"
+    "token_price_usd": 1.859724428e-06,
+    "fdv_usd": 163645063.346013,
+    "total_supply_onchain": "8799425380875667855.0"
   },
   "chain": {
     "mint": {
@@ -90,23 +90,28 @@
       "program": "spl-token",
       "mint_authority": null,
       "freeze_authority": null,
-      "supply_raw": "8799425389540201365",
+      "supply_raw": "8799425380875667753",
       "decimals": 5,
       "is_initialized": true
     },
     "concentration": {
-      "available": false
+      "available": true,
+      "accounts_seen": 10,
+      "top1_pct": 10.62,
+      "top5_pct": 32.22,
+      "top10_pct": 40.4,
+      "caveat": "From CoinGecko onchain API top holders."
     }
   },
   "stats": {
-    "points": 721,
+    "points": 720,
     "sufficient": true,
     "volatility_pct": 1.05,
-    "max_drawdown_pct": -42.67,
-    "period_change_pct": -34.81,
+    "max_drawdown_pct": -42.61,
+    "period_change_pct": -34.89,
     "worst_step_pct": -9.35,
     "best_step_pct": 4.36,
-    "volume_median": 22299438.89825,
+    "volume_median": 22286366.7290176,
     "volume_max": 46687919.39784723,
     "volume_spike_ratio": 2.09,
     "volume_last_vs_median": 0.58
@@ -114,17 +119,17 @@
   "comparables": [
     {
       "category": "Meme",
-      "category_market_cap_usd": 17017661552.588375,
-      "category_volume_24h_usd": 1083445506.2319179,
-      "category_change_24h_pct": -2.7700421472111496
+      "category_market_cap_usd": 16972027792.736588,
+      "category_volume_24h_usd": 1112931038.1890142,
+      "category_change_24h_pct": -1.8786520630727
     }
   ],
   "errors": [
     "solana rpc holders: Solana RPC failed after retries: HTTP Error 403: Forbidden"
   ],
   "assessment": {
-    "risk_score": 12.0,
-    "verdict": "LOW RISK (with data gaps \u2014 see report)",
+    "risk_score": 19.0,
+    "verdict": "LOW RISK",
     "components": {
       "liquidity": {
         "points": 5.0,
@@ -134,9 +139,12 @@
         ]
       },
       "holder_concentration": {
-        "points": 0.0,
+        "points": 7.0,
         "max": 20,
-        "notes": []
+        "notes": [
+          "Top 10 accounts hold >=40% of supply",
+          "From CoinGecko onchain API top holders."
+        ]
       },
       "authority": {
         "points": 0.0,
@@ -162,19 +170,27 @@
       }
     },
     "flags": [],
-    "data_gaps": [
-      "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)"
-    ],
+    "data_gaps": [],
     "evidence": [
       {
         "metric": "DEX liquidity (total reserve, USD)",
-        "value": 629729,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 628619,
+        "source": "CoinGecko onchain API"
       },
       {
         "metric": "DEX 24h volume / DEX liquidity",
-        "value": 0.57,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 0.56,
+        "source": "CoinGecko onchain API"
+      },
+      {
+        "metric": "Top-10 token accounts share (%)",
+        "value": 40.4,
+        "source": "Solana RPC getTokenLargestAccounts"
+      },
+      {
+        "metric": "Top-1 token account share (%)",
+        "value": 10.62,
+        "source": "Solana RPC getTokenLargestAccounts"
       },
       {
         "metric": "Mint authority",
@@ -193,12 +209,12 @@
       },
       {
         "metric": "30d max drawdown (%)",
-        "value": -42.67,
+        "value": -42.61,
         "source": "CoinGecko market_chart 30d"
       },
       {
         "metric": "30d price change (%)",
-        "value": -34.81,
+        "value": -34.89,
         "source": "CoinGecko market_chart 30d"
       },
       {
@@ -218,17 +234,17 @@
       },
       {
         "metric": "Fully diluted valuation, onchain (USD)",
-        "value": 162581489,
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+        "value": 163645063,
+        "source": "CoinGecko onchain API"
       }
     ],
     "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
   },
-  "runtime_s": 36.6,
+  "runtime_s": 37.4,
   "api_usage": {
-    "coingecko_calls": 0,
-    "cache_hits": 18,
-    "tier": "public"
+    "coingecko_calls": 2,
+    "cache_hits": 19,
+    "tier": "pro"
   },
   "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
 }

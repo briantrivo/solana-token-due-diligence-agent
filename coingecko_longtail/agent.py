@@ -177,13 +177,17 @@ class DueDiligenceAgent:
                 errors.append(f"solana rpc holders: {e}")
                 chain["concentration"] = {"available": False}
             # Concentration fallback: CoinGecko onchain top holders (Analyst key)
-            if self.cg.api_key and not (chain.get("concentration") or {}).get("available"):
+            if (self.cg.api_key or getattr(self.cg, "vault_mode", False)) and not (chain.get("concentration") or {}).get("available"):
                 try:
                     holders, hsrc = self.cg.onchain_top_holders(SOLANA_PLATFORM, mint)
-                    rows = holders.get("data") or []
+                    data = holders.get("data") or {}
+                    if isinstance(data, dict):
+                        rows = (data.get("attributes") or {}).get("holders") or []
+                    else:
+                        rows = data
                     pcts = []
                     for row in rows:
-                        at = row.get("attributes") or {}
+                        at = row.get("attributes") or row
                         pct = at.get("percentage") or at.get("percent") or at.get("share_percentage")
                         if pct is not None:
                             pcts.append(float(pct))

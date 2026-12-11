@@ -1,59 +1,67 @@
 [
   {
-    "pool": "ONE / SOL",
-    "reserve_usd": "158.299160511457",
-    "created_at": "2026-12-11T14:10:52Z",
-    "base_mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+    "pool": "MOG / SOL",
+    "reserve_usd": null,
+    "created_at": "2026-12-11T17:06:42Z",
+    "base_mint": "F1EZdSW8kt3whR9VWb2QghyCboxT5QRA1nLCXYfupump",
     "report": {
-      "query": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+      "query": "F1EZdSW8kt3whR9VWb2QghyCboxT5QRA1nLCXYfupump",
       "resolved": {
         "coin_id": null,
-        "mint": "9pdVFeFLdTLP8Le5QSrhCWQYaTn7qDgv4L1Ayeyypump",
+        "mint": "F1EZdSW8kt3whR9VWb2QghyCboxT5QRA1nLCXYfupump",
         "name": null,
         "symbol": null,
         "via": "mint address (no CoinGecko listing)"
       },
-      "generated_at_utc": "2026-12-11T14:12:59+00:00",
+      "generated_at_utc": "2026-12-11T17:12:17+00:00",
       "market": {},
       "onchain": {
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "source": "CoinGecko onchain API",
         "pools_found": 1,
-        "total_reserve_usd": 195.6,
-        "dex_volume_24h_usd": 578.39,
+        "total_reserve_usd": 3430.8,
+        "dex_volume_24h_usd": 2206.18,
         "top_pools": [
           {
-            "pool": "ONE / SOL",
+            "pool": "MOG / SOL",
             "dex": "pump-fun",
-            "reserve_usd": 195.5968,
-            "volume_24h_usd": 578.391622995,
-            "price_change_24h_pct": "-84.75"
+            "reserve_usd": 3430.80362601684,
+            "volume_24h_usd": 2206.1837315048,
+            "price_change_24h_pct": "260.62"
           }
         ],
-        "token_price_usd": 7.095708339e-07,
-        "fdv_usd": 1419.1416678218,
-        "total_supply_onchain": "2000000000000000.0"
+        "token_price_usd": 1.292447144e-05,
+        "fdv_usd": 12924.4714377326,
+        "total_supply_onchain": "1000000000000000.0"
       },
       "chain": {
         "mint": {
-          "found": false
+          "found": true,
+          "program": "spl-token-2022",
+          "mint_authority": null,
+          "freeze_authority": null,
+          "supply_raw": "1000000000000000",
+          "decimals": 6,
+          "is_initialized": true
+        },
+        "concentration": {
+          "available": false
         }
       },
       "stats": {},
       "chart": null,
       "comparables": [],
       "errors": [
-        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+        "solana rpc holders: Solana RPC failed after retries: Remote end closed connection without response"
       ],
       "assessment": {
-        "risk_score": 34.0,
+        "risk_score": 28.0,
         "verdict": "MODERATE RISK (with data gaps \u2014 see report)",
         "components": {
           "liquidity": {
-            "points": 26.0,
+            "points": 22.0,
             "max": 30,
             "notes": [
-              "DEX reserves under $10k \u2014 exits can move price violently",
-              "DEX 24h volume >1.5x DEX liquidity \u2014 elevated churn"
+              "DEX reserves under $10k \u2014 exits can move price violently"
             ]
           },
           "holder_concentration": {
@@ -64,7 +72,10 @@
           "authority": {
             "points": 0.0,
             "max": 20,
-            "notes": []
+            "notes": [
+              "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+              "Freeze authority revoked"
+            ]
           },
           "volatility_anomaly": {
             "points": 0.0,
@@ -72,94 +83,110 @@
             "notes": []
           },
           "maturity": {
-            "points": 8.0,
+            "points": 6.0,
             "max": 10,
             "notes": [
               "No market-cap rank \u2014 unranked/micro-cap",
-              "FDV under $10k \u2014 micro-cap, exit liquidity is fragile"
+              "FDV under $100k \u2014 very small"
             ]
           }
         },
-        "flags": [
-          "MICRO_FDV"
-        ],
+        "flags": [],
         "data_gaps": [
           "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
-          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
           "Price history too short for volatility analysis (<5 data points)"
         ],
         "evidence": [
           {
             "metric": "DEX liquidity (total reserve, USD)",
-            "value": 196,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 3431,
+            "source": "CoinGecko onchain API"
           },
           {
             "metric": "DEX 24h volume / DEX liquidity",
-            "value": 2.96,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 0.64,
+            "source": "CoinGecko onchain API"
+          },
+          {
+            "metric": "Mint authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
+          },
+          {
+            "metric": "Freeze authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
           },
           {
             "metric": "Fully diluted valuation, onchain (USD)",
-            "value": 1419,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 12924,
+            "source": "CoinGecko onchain API"
           }
         ],
         "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
       },
-      "runtime_s": 51.2,
+      "runtime_s": 38.7,
       "api_usage": {
-        "coingecko_calls": 14,
-        "cache_hits": 7,
-        "tier": "public"
+        "coingecko_calls": 3,
+        "cache_hits": 22,
+        "tier": "pro"
       },
       "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
     }
   },
   {
-    "pool": "SRS / SOL",
-    "reserve_usd": "347.599627115115",
-    "created_at": "2026-12-11T14:10:51Z",
-    "base_mint": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+    "pool": "MUG / SOL",
+    "reserve_usd": null,
+    "created_at": "2026-12-11T17:06:39Z",
+    "base_mint": "GKFvfANVdVA5TCFnaWVPmfZj4hBGrx5antrmDV7hEycT",
     "report": {
-      "query": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+      "query": "GKFvfANVdVA5TCFnaWVPmfZj4hBGrx5antrmDV7hEycT",
       "resolved": {
         "coin_id": null,
-        "mint": "CioEvFDo6XDj9L7vYWsHdgAAESVCe64S3Te4SJMSpump",
+        "mint": "GKFvfANVdVA5TCFnaWVPmfZj4hBGrx5antrmDV7hEycT",
         "name": null,
         "symbol": null,
         "via": "mint address (no CoinGecko listing)"
       },
-      "generated_at_utc": "2026-12-11T14:13:48+00:00",
+      "generated_at_utc": "2026-12-11T17:13:04+00:00",
       "market": {},
       "onchain": {
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "source": "CoinGecko onchain API",
         "pools_found": 1,
-        "total_reserve_usd": 435.87,
-        "dex_volume_24h_usd": 162.15,
+        "total_reserve_usd": 1311.54,
+        "dex_volume_24h_usd": 1871.16,
         "top_pools": [
           {
-            "pool": "SRS / SOL",
+            "pool": "MUG / SOL",
             "dex": "pump-fun",
-            "reserve_usd": 435.8718,
-            "volume_24h_usd": 162.1497728624,
-            "price_change_24h_pct": "-65.02"
+            "reserve_usd": 1311.5413,
+            "volume_24h_usd": 1871.1562998,
+            "price_change_24h_pct": "-29.49"
           }
         ],
-        "token_price_usd": 5.81701006e-07,
-        "fdv_usd": 1163.4020119262,
-        "total_supply_onchain": "2000000000000000.0"
+        "token_price_usd": 1.65932862e-06,
+        "fdv_usd": 1659.3286196795,
+        "total_supply_onchain": "1000000000000000.0"
       },
       "chain": {
         "mint": {
-          "found": false
+          "found": true,
+          "program": "spl-token-2022",
+          "mint_authority": null,
+          "freeze_authority": null,
+          "supply_raw": "1000000000000000",
+          "decimals": 6,
+          "is_initialized": true
+        },
+        "concentration": {
+          "available": false
         }
       },
       "stats": {},
       "chart": null,
       "comparables": [],
       "errors": [
-        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+        "solana rpc holders: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
       ],
       "assessment": {
         "risk_score": 30.0,
@@ -180,7 +207,10 @@
           "authority": {
             "points": 0.0,
             "max": 20,
-            "notes": []
+            "notes": [
+              "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+              "Freeze authority revoked"
+            ]
           },
           "volatility_anomaly": {
             "points": 0.0,
@@ -201,81 +231,99 @@
         ],
         "data_gaps": [
           "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
-          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
           "Price history too short for volatility analysis (<5 data points)"
         ],
         "evidence": [
           {
             "metric": "DEX liquidity (total reserve, USD)",
-            "value": 436,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 1312,
+            "source": "CoinGecko onchain API"
           },
           {
             "metric": "DEX 24h volume / DEX liquidity",
-            "value": 0.37,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 1.43,
+            "source": "CoinGecko onchain API"
+          },
+          {
+            "metric": "Mint authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
+          },
+          {
+            "metric": "Freeze authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
           },
           {
             "metric": "Fully diluted valuation, onchain (USD)",
-            "value": 1163,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 1659,
+            "source": "CoinGecko onchain API"
           }
         ],
         "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
       },
-      "runtime_s": 49.0,
+      "runtime_s": 46.5,
       "api_usage": {
-        "coingecko_calls": 16,
-        "cache_hits": 7,
-        "tier": "public"
+        "coingecko_calls": 4,
+        "cache_hits": 24,
+        "tier": "pro"
       },
       "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
     }
   },
   {
-    "pool": "Neymar / SOL",
-    "reserve_usd": "1686.75679210025",
-    "created_at": "2026-12-11T14:10:51Z",
-    "base_mint": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+    "pool": "MUG / COINx",
+    "reserve_usd": "3278.806542279",
+    "created_at": "2026-12-11T17:06:38Z",
+    "base_mint": "63upxNHA9VgGwkBAzVE4rpmZSTBvayym9KUaE2DHpump",
     "report": {
-      "query": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+      "query": "63upxNHA9VgGwkBAzVE4rpmZSTBvayym9KUaE2DHpump",
       "resolved": {
         "coin_id": null,
-        "mint": "EtKUEVkSMtFMR6ZZ4KXCraqmRCsePRwABwVDBDs1pump",
+        "mint": "63upxNHA9VgGwkBAzVE4rpmZSTBvayym9KUaE2DHpump",
         "name": null,
         "symbol": null,
         "via": "mint address (no CoinGecko listing)"
       },
-      "generated_at_utc": "2026-12-11T14:14:32+00:00",
+      "generated_at_utc": "2026-12-11T17:13:47+00:00",
       "market": {},
       "onchain": {
-        "source": "GeckoTerminal public API (CoinGecko onchain mirror)",
+        "source": "CoinGecko onchain API",
         "pools_found": 1,
-        "total_reserve_usd": 1278.37,
-        "dex_volume_24h_usd": 74.82,
+        "total_reserve_usd": 3274.35,
+        "dex_volume_24h_usd": 2382.27,
         "top_pools": [
           {
-            "pool": "Neymar / SOL",
+            "pool": "MUG / COINx",
             "dex": "pump-fun",
-            "reserve_usd": 1278.3669,
-            "volume_24h_usd": 74.8184619493,
-            "price_change_24h_pct": "0.94"
+            "reserve_usd": 3274.3486,
+            "volume_24h_usd": 2382.2658354523,
+            "price_change_24h_pct": "-11.29"
           }
         ],
-        "token_price_usd": 1.616763916e-06,
-        "fdv_usd": 3233.5278310761,
-        "total_supply_onchain": "2000000000000000.0"
+        "token_price_usd": 3.167119073e-06,
+        "fdv_usd": 3167.119072755,
+        "total_supply_onchain": "1000000000000000.0"
       },
       "chain": {
         "mint": {
-          "found": false
+          "found": true,
+          "program": "spl-token-2022",
+          "mint_authority": null,
+          "freeze_authority": null,
+          "supply_raw": "1000000000000000",
+          "decimals": 6,
+          "is_initialized": true
+        },
+        "concentration": {
+          "available": false
         }
       },
       "stats": {},
       "chart": null,
       "comparables": [],
       "errors": [
-        "solana rpc: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
+        "solana rpc holders: Solana RPC failed after retries: HTTP Error 429: Too Many Requests"
       ],
       "assessment": {
         "risk_score": 30.0,
@@ -296,7 +344,10 @@
           "authority": {
             "points": 0.0,
             "max": 20,
-            "notes": []
+            "notes": [
+              "Mint authority revoked \u2014 supply cannot be inflated by issuer",
+              "Freeze authority revoked"
+            ]
           },
           "volatility_anomaly": {
             "points": 0.0,
@@ -317,33 +368,42 @@
         ],
         "data_gaps": [
           "Holder concentration unavailable (RPC largest-accounts empty or supply unknown)",
-          "Mint account not found via Solana RPC (non-SPL token or wrong mint address)",
           "Price history too short for volatility analysis (<5 data points)"
         ],
         "evidence": [
           {
             "metric": "DEX liquidity (total reserve, USD)",
-            "value": 1278,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 3274,
+            "source": "CoinGecko onchain API"
           },
           {
             "metric": "DEX 24h volume / DEX liquidity",
-            "value": 0.06,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 0.73,
+            "source": "CoinGecko onchain API"
+          },
+          {
+            "metric": "Mint authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
+          },
+          {
+            "metric": "Freeze authority",
+            "value": "revoked (null)",
+            "source": "Solana RPC getAccountInfo (mint account)"
           },
           {
             "metric": "Fully diluted valuation, onchain (USD)",
-            "value": 3234,
-            "source": "GeckoTerminal public API (CoinGecko onchain mirror)"
+            "value": 3167,
+            "source": "CoinGecko onchain API"
           }
         ],
         "model_note": "Rule-based score; every point traces to a cited data point above. This is risk screening, not financial advice."
       },
-      "runtime_s": 44.3,
+      "runtime_s": 42.7,
       "api_usage": {
-        "coingecko_calls": 18,
-        "cache_hits": 7,
-        "tier": "public"
+        "coingecko_calls": 5,
+        "cache_hits": 26,
+        "tier": "pro"
       },
       "attribution": "Market and onchain data by CoinGecko (https://www.coingecko.com). Mint/holder data read directly from Solana mainnet RPC."
     }

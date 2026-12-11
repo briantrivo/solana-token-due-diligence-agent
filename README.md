@@ -159,8 +159,9 @@ Headline format:
 
 ```
 # Token Due-Diligence Memo — Bonk (BONK)
-Verdict: LOW RISK — risk score 12.0/100
+Verdict: LOW RISK — risk score 19.0/100
 - DEX liquidity: $629,729 across 20 pools (Orca/Meteora/…)
+- Holder concentration: top 10 accounts hold 40.4% of supply (CoinGecko onchain top holders)
 - Mint authority: revoked · Freeze authority: revoked
 - Flags: none · Evidence: every number cited to CoinGecko / Solana RPC
 ```

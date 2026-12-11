@@ -28,9 +28,12 @@ class CoinGeckoClient:
     def __init__(self, api_key: str | None = None, cache_dir: str | Path = ".cache/coingecko",
                  min_interval_s: float = 2.5, cache_ttl_s: int = 900):
         self.api_key = api_key if api_key is not None else os.environ.get("COINGECKO_API_KEY", "")
-        tier = os.environ.get("COINGECKO_API_TIER", "pro" if self.api_key else "public").lower()
+        # Vault mode (local operator runs): the key lives in a secure vault and
+        # is injected per-request by the runtime; no key value is present here.
+        self.vault_mode = os.environ.get("COINGECKO_VAULT", "") == "1"
+        tier = os.environ.get("COINGECKO_API_TIER", "pro" if (self.api_key or self.vault_mode) else "public").lower()
         self.tier = tier
-        if tier == "pro" and self.api_key:
+        if tier == "pro" and (self.api_key or self.vault_mode):
             self.base = PRO_BASE
             self._key_header = "x-cg-pro-api-key"
         elif tier == "demo" and self.api_key:
@@ -63,9 +66,15 @@ class CoinGeckoClient:
         if wait > 0:
             time.sleep(wait)
         headers = {"Accept": "application/json", "User-Agent": "solana-dd-agent/1.0 (Long Tail hackathon)"}
-        if self._key_header:
+        if self._key_header and self.api_key:
             headers[self._key_header] = self.api_key
         req = urllib.request.Request(url, headers=headers)
+        if self.vault_mode:
+            import sys as _sys
+            _sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
+            from dynamic_credentials import add_surrogate_to_request
+            add_surrogate_to_request(req, "custom.coingecko",
+                                     allowed_hosts=["pro-api.coingecko.com", "api.coingecko.com"])
         for attempt in range(4):
             try:
                 self._last_call = time.time()
