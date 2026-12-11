@@ -165,10 +165,18 @@ Verdict: LOW RISK — risk score 12.0/100
 - Flags: none · Evidence: every number cited to CoinGecko / Solana RPC
 ```
 
+![Due-diligence memo — BONK](assets/screenshot_bonk_memo.png)
+![Live sample scores and new-pool scout](assets/screenshot_scores_scout.png)
 ![Price and volume, 30d](assets/bonk_price_volume.png)
 ![Risk score breakdown](assets/risk_breakdown.png)
 ![Agent at work — MCP tools](assets/mcp_tools.png)
 ![New-pool scout output](assets/scout_output.png)
+
+## Demo video
+
+A 1:50 demo video walks through a live `analyze` run, the score
+breakdown, scout mode, and the MCP tool call. Video link:
+**[TO BE ADDED — YouTube link after upload]**
 
 ## Scoring model (transparent by design)
 
